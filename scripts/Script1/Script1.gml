@@ -66,43 +66,43 @@ function func_to_string(expr) {
 	switch (expr.tok) {
 		case TOKENS.ADD:
 			return(func_to_string(expr.a) + " + " + func_to_string(expr.b));
-		break;
+		
 		
 		case TOKENS.SUB:
 			return(func_to_string(expr.a) + " - " + func_to_string(expr.b));
-		break;
+	
 		
 		case TOKENS.MULT:
 			return(func_to_string(expr.a) + " * " + func_to_string(expr.b));
-		break;
+		
 		
 		case TOKENS.DIV:
 			return(func_to_string(expr.a) + " / " + func_to_string(expr.b));
-		break;
+		
 		
 		case TOKENS.COMPOSE: //Make Compose dictate (x)
 			return(func_to_string(expr.a) + " + " + func_to_string(expr.b));
-		break;
+		
 		
 		case TOKENS.IDENTITY:
 			return "x";
-		break;
+	
 		
 		case TOKENS.SIN:
 			return "sin";
-		break;
+	
 		
 		case TOKENS.COS:
 			return "cos";
-		break;
+		
 		
 		case TOKENS.TAN:
 			return "tan";
-		break;
+	
 		
 		case TOKENS.CONSTANT:
 			return string(tok.a);
-		break;
+	
 	}
 }
 
